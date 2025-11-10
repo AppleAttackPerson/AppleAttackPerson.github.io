@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+  #title{
+    margin-top: 10px;   /* moves it down */
+    margin-left: 10px; /* moves it right */
+  }
+
+/* Navbar container */
+ul {
+  list-style-type: none;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #333; 
+  display: flex;          
+  justify-content: center; 
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+/* Each menu item */
+li {
+  flex: 1;                 
+  text-align: center;
+}
+
+/* Links */
+li a {
+  display: block;
+  padding: 20px 0;         
+  font-size: 18px;
+  color: white;
+  text-decoration: none;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Hover effect */
+li a:hover {
+  background-color: #575757;
+}
+
+
+</style>
+</head>
+<body>
+<h1 id="title">North Penn Community Website</h1>
+<ul>
+  <li><a href="timeline.html">Timeline</a></li>
+  <li><a href="map.html">Map</a></li>
+  <li><a>Festivals</a></li>
+  <li><a href="gallery.html">Gallery</a></li>
+  <li><a>About</a></li>
+</ul>
+ 
+</body>
+</html>
+ 
